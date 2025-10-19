@@ -1,6 +1,5 @@
 # **Mysql_Framework**
 
-[![RSpec](https://github.com/Gabryx412-Coder/mysql_framework/actions/workflows/rspec.yml/badge.svg)](https://github.com/Gabryx412-Coder/mysql_framework/actions/workflows/rspec.yml)  
 [![Maintainability](https://api.codeclimate.com/v1/badges/36068a1f03ea88d08b86/maintainability)](https://codeclimate.com/github/Gabryx412-Coder/mysql_framework/maintainability)  
 [![Test Coverage](https://api.codeclimate.com/v1/badges/36068a1f03ea88d08b86/test_coverage)](https://codeclimate.com/github/Gabryx412-Coder/mysql_framework/test_coverage)  
 [![Gem Version](https://badge.fury.io/rb/mysql_framework.svg)](https://badge.fury.io/rb/mysql_framework)
